@@ -15,9 +15,9 @@ public:
             left.push_back(left_sum);
         }
         
-        for(int i=0; i<left.size(); i++){
-            cout<<left[i]<< " ";
-        }
+        // for(int i=0; i<left.size(); i++){
+        //     cout<<left[i]<< " ";
+        // }
 
         for(int i=n-1; i > 0; i--){
             right_sum = right_sum + nums[i];
@@ -26,9 +26,9 @@ public:
 
         reverse(right.begin(), right.end());
         
-        for(int i=0; i<right.size(); i++){
-            cout<<right[i]<< " ";
-        }
+        // for(int i=0; i<right.size(); i++){
+        //     cout<<right[i]<< " ";
+        // }
 
         vector<int>ans;
         for(int i=0; i<n; i++){
