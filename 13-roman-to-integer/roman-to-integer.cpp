@@ -15,12 +15,12 @@ public:
         for(int i=0; i<s.size(); i++){
             int curr = s[i];
             // auto it = mpp.find(curr) != mpp.end();
-            sum = sum + mpp[curr];
             if(mpp[curr] > mpp[prev]){
                 sum -= mpp[prev];
-                sum -= mpp[prev];
+                sum += mpp[curr] - mpp[prev];
                 
-
+            }else{
+                 sum = sum + mpp[curr];
             }
             prev = curr;
 
